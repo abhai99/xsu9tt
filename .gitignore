@@ -1,0 +1,22 @@
+# Sensitive Info
+.env
+*.pyc
+__pycache__/
+
+# Engine & Logs
+engine_debug.log
+analysis_logs/
+assets_data/
+
+# Local Python Scripts (If you only want to push the UI)
+*.py
+run_all.bat
+debug_live.py
+debug_ws.py
+backtest*.py
+qx.py
+
+# Others
+.git/
+node_modules/
+.ipynb_checkpoints/

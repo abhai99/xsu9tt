@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/data",
+      "destination": "http://YOUR_LOCAL_IP:8002/data"
+    }
+  ]
+}

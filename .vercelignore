@@ -1,0 +1,8 @@
+.git
+node_modules
+*.py
+assets_data
+analysis_logs
+.env
+engine_debug.log
+dashboard
